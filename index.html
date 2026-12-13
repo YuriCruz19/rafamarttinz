@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rafael Marttinz</title>
+<meta name="description" content="Tudo que sempre quis ver">
+<meta name="theme-color" content="#0d0d0d">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{min-height:100%}
+  body{
+    font-family:'Poppins',system-ui,sans-serif;color:#fff;
+    background:
+      radial-gradient(ellipse 90% 45% at 50% 0%, rgba(120,20,20,.55), transparent 70%),
+      radial-gradient(ellipse 60% 40% at 100% 100%, rgba(90,15,15,.35), transparent 70%),
+      #0d0d0d;
+    background-attachment:fixed;
+    display:flex;justify-content:center;padding:56px 18px 40px;
+  }
+  main{width:100%;max-width:420px;display:flex;flex-direction:column;align-items:center}
+  .avatar{position:relative;width:108px;height:108px;margin-bottom:22px}
+  .avatar img{
+    width:100%;height:100%;object-fit:cover;border-radius:50%;
+    border:3px solid #e53935;
+    box-shadow:0 0 22px rgba(229,57,53,.55);
+    background:#222;
+  }
+  .avatar .online{
+    position:absolute;right:4px;bottom:6px;width:16px;height:16px;border-radius:50%;
+    background:#22c55e;border:3px solid #111;box-shadow:0 0 8px rgba(34,197,94,.8);
+  }
+  h1{
+    font-family:'Anton',Impact,sans-serif;font-weight:400;font-size:38px;
+    letter-spacing:2px;text-transform:uppercase;text-align:center;
+    text-shadow:0 0 18px rgba(255,80,80,.35);
+  }
+  .subtitle{margin-top:8px;font-size:12px;letter-spacing:2.5px;text-transform:uppercase;color:#9a9a9a;text-align:center}
+  .divider{
+    width:44px;height:2px;margin:36px 0 34px;border-radius:2px;
+    background:linear-gradient(90deg,transparent,#e53935,transparent);box-shadow:0 0 8px #e53935;
+  }
+  .links{width:100%;display:flex;flex-direction:column;gap:14px}
+  .card{
+    display:flex;align-items:center;gap:14px;padding:18px;border-radius:16px;
+    background:#171717;border:1px solid #2a2a2a;color:inherit;text-decoration:none;
+    transition:transform .15s ease,background .15s ease,border-color .15s ease;
+  }
+  .card:hover{transform:translateY(-2px);background:#1e1e1e;border-color:#3a3a3a}
+  .card:active{transform:scale(.99)}
+  .icon{width:52px;height:52px;flex-shrink:0;border-radius:12px;display:grid;place-items:center}
+  .icon.lj{background:#2a1a0e;border:1px solid #6b3b12;font-size:28px;line-height:1}
+  .icon.tg{background:#29a9eb}
+  .icon.tg svg{width:28px;height:28px;fill:#fff;margin-left:-2px}
+  .info{flex:1;min-width:0}
+  .title{font-family:'Anton',sans-serif;font-size:17px;letter-spacing:1px;text-transform:uppercase}
+  .desc{font-size:13px;color:#9a9a9a;margin:2px 0 8px;line-height:1.35}
+  .badge{
+    display:inline-flex;align-items:center;gap:5px;font-size:10px;font-weight:600;
+    letter-spacing:1.2px;text-transform:uppercase;padding:3px 10px;border-radius:999px;border:1px solid currentColor;
+  }
+  .badge.or{color:#f5a623;background:rgba(245,166,35,.08)}
+  .badge.bl{color:#38bdf8;background:rgba(56,189,248,.08)}
+  .chev{color:#555;font-size:20px;padding-left:4px}
+  footer{margin-top:48px;font-size:10px;letter-spacing:2px;text-transform:uppercase;color:#444}
+  @media (max-width:380px){h1{font-size:32px}.desc{font-size:12px}}
+</style>
+</head>
+<body>
+<main>
+  <div class="avatar">
+    <img src="data:image/webp;base64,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" alt="Rafael Marttinz">
+    <span class="online" title="Online"></span>
+  </div>
+  <h1>Rafael Marttinz</h1>
+  <p class="subtitle">Tudo que sempre quis ver</p>
+  <div class="divider"></div>
+  <nav class="links">
+    <a class="card" href="#LARANJINHA" target="_blank" rel="noopener">
+      <div class="icon lj">🍊</div>
+      <div class="info">
+        <div class="title">Laranjinha</div>
+        <div class="desc">Conteúdo completo exclusivo</div>
+        <span class="badge or">🔥 Assine agora</span>
+      </div>
+      <span class="chev">›</span>
+    </a>
+    <a class="card" href="https://t.me/RafamarttinzBot" target="_blank" rel="noopener">
+      <div class="icon tg"><svg viewBox="0 0 24 24"><path d="M2 11.5 21 3l-3.5 18-6.2-5.1-3.3 3.1.4-4.9L17 7.6 6.6 13.9z"/></svg></div>
+      <div class="info">
+        <div class="title">Telegram</div>
+        <div class="desc">Todos meus conteúdos exclusivos</div>
+        <span class="badge bl">⚡ 70% OFF</span>
+      </div>
+      <span class="chev">›</span>
+    </a>
+  </nav>
+  <footer>© 2026 Rafael Marttinz</footer>
+</main>
+</body>
+</html>
